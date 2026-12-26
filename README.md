@@ -11,15 +11,15 @@
 ## Projects
 
 <p align="center">
-<a href="https://github.com/holtdroid"><picture>
+<a href="https://github.com/holtdroid/holtdroid"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-holtdroid-dark.svg">
   <img src="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-holtdroid-light.svg" width="100%" alt="Holtdroid — self-hosted Android sandboxes for APK testing">
 </picture></a>
-<a href="https://github.com/holtkeeper"><picture>
+<a href="https://github.com/holtkeeper/holtkeeper"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-holtkeeper-dark.svg">
   <img src="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-holtkeeper-light.svg" width="100%" alt="Holtkeeper — automation engine for a fleet of Git repositories">
 </picture></a>
-<a href="https://favicons.page"><picture>
+<a href="https://github.com/peleda-app/favicons"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-favicons-dark.svg">
   <img src="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-favicons-light.svg" width="100%" alt="favicons.page — any website's icon as a clean SVG with light and dark theme colours">
 </picture></a>
@@ -27,9 +27,13 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-eventide-dark.svg">
   <img src="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-eventide-light.svg" width="100%" alt="Eventide — Home Assistant calendar card">
 </picture></a>
-<a href="https://holtdroid.github.io/chromium-builds/"><picture>
+<a href="https://github.com/holtdroid/chromium-builds"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-chromium-builds-dark.svg">
   <img src="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-chromium-builds-light.svg" width="100%" alt="Chromium Builds — Chromium and Android WebView APKs for every version since Android 11">
+</picture></a>
+<a href="https://github.com/kriakiku/birdcount"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-birdcount-dark.svg">
+  <img src="https://raw.githubusercontent.com/kriakiku/kriakiku/output/plaque-birdcount-light.svg" width="100%" alt="Birdcount — usage numbers of open source projects in Grafana and live images">
 </picture></a>
 </p>
 

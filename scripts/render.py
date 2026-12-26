@@ -92,6 +92,15 @@ def chromium_tabs(t):
     )
 
 
+def birdcount(t):
+    return (
+        f'<g transform="translate(32 32) scale(.94) translate(-32.5 -31.5)"><g fill="{t["title"]}">'
+        '<rect x="7" y="11" width="8" height="44" rx="4"/><rect x="19" y="11" width="8" height="44" rx="4"/><rect x="31" y="11" width="8" height="44" rx="4"/>'
+        '<path fill-rule="evenodd" d="M43 51V15.5A7.5 7.5 0 0 1 58 15.5L63 21H51V51A4 4 0 0 1 43 51ZM53 15.5A2.5 2.5 0 1 1 48 15.5A2.5 2.5 0 1 1 53 15.5Z"/></g>'
+        '<path d="M6 48L55 28.5" fill="none" stroke="#ff6b4a" stroke-width="8" stroke-linecap="round"/></g>'
+    )
+
+
 def holtkeeper_eyes(icon):
     eyes = re.findall(r'<circle cx="(?:2[12]|4[23])[.\d]*" cy="3[0-2][.\d]*" r="[\d.]+" fill="#(?:0b0b0c|fff)"/>', icon)
     for e in eyes:
@@ -101,19 +110,19 @@ def holtkeeper_eyes(icon):
 
 
 PROJECTS = [
-    dict(slug="holtdroid", url="https://github.com/holtdroid", repo="holtdroid/holtdroid", title="Holtdroid", accent=GREEN,
+    dict(slug="holtdroid", url="https://github.com/holtdroid/holtdroid", repo="holtdroid/holtdroid", title="Holtdroid", accent=GREEN,
          glows=[(60, 40, 300, 150, GREEN, 1), (430, 150, 320, 110, "#14b8a6", .7), (800, -10, 200, 110, "#a3e635", .45)],
          text="Self-hosted Android sandboxes in a browser tab for APK and WebView testing.",
          icon=HOLTDROID.replace('<path d="M20 16l-4-7M44 16l4-7"', '<path class="ant" d="M20 16l-4-7M44 16l4-7"'),
          css=".ant{transform-origin:32px 17px;animation:wiggle 4s ease-in-out infinite}"
              "@keyframes wiggle{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-8deg)}90%{transform:rotate(7deg)}95%{transform:rotate(-4deg)}}"),
-    dict(slug="holtkeeper", url="https://github.com/holtkeeper", repo="holtkeeper/holtkeeper", title="Holtkeeper", accent=ORANGE,
+    dict(slug="holtkeeper", url="https://github.com/holtkeeper/holtkeeper", repo="holtkeeper/holtkeeper", title="Holtkeeper", accent=ORANGE,
          glows=[(70, 110, 300, 150, ORANGE, 1), (470, -20, 300, 110, "#ffb547", .65), (830, 140, 220, 120, "#f43f5e", .5)],
          text="AI review, dependency updates, audits and releases for a fleet of Git repositories.",
          icon=holtkeeper_eyes(HOLTKEEPER),
          css=".eye{transform-origin:32px 32px;animation:blink 5s infinite}"
              "@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}"),
-    dict(slug="favicons", url="https://favicons.page", repo="peleda-app/favicons", title="favicons.page", accent="#e8613c",
+    dict(slug="favicons", url="https://github.com/peleda-app/favicons", repo="peleda-app/favicons", title="favicons.page", accent="#e8613c",
          glows=[(40, 70, 280, 160, "#e8613c", 1), (380, -30, 300, 100, "#fbbf24", .55), (790, 150, 260, 120, FUCHSIA, .55)],
          text="Any website’s icon as a clean, sandboxed SVG with light and dark theme colours.",
          icon=lambda t: f'<g transform="translate(32 32) scale(1.15) translate(-32 -34)"><path d="M8 52V24a8 8 0 0 1 8-8h20a8 8 0 0 1 7.2 4.5L48 30h0a4 4 0 0 0 3.6 2.2H56V52Z" fill="{t["fv_glyph"]}"/><rect class="dot" x="15" y="22" width="14" height="14" rx="4" fill="#e8613c"/><rect x="33" y="27" width="10" height="4" rx="2" fill="{t["fv_slot"]}" opacity=".25"/></g>',
@@ -124,10 +133,15 @@ PROJECTS = [
          text="A Home Assistant calendar card where events rise before they start and ebb while they run.",
          icon=eventide,
          css=""),
-    dict(slug="chromium-builds", url="https://holtdroid.github.io/chromium-builds/", repo="holtdroid/chromium-builds", title="Chromium Builds", accent="#2f6fe4",
+    dict(slug="chromium-builds", url="https://github.com/holtdroid/chromium-builds", repo="holtdroid/chromium-builds", title="Chromium Builds", accent="#2f6fe4",
          glows=[(70, 30, 300, 150, "#2f6fe4", 1), (440, 160, 300, 110, "#60a5fa", .55), (820, -10, 220, 120, "#1d4ed8", .5)],
          text="Chromium and Android WebView APKs since Android 11, x86_64 and arm64, with H.264, AAC, HEVC codecs and DevTools.",
          icon=chromium_tabs, icon_size=90,
+         css=""),
+    dict(slug="birdcount", url="https://github.com/kriakiku/birdcount", repo="kriakiku/birdcount", title="Birdcount", accent="#ff6b4a",
+         glows=[(60, 20, 300, 150, "#ff6b4a", 1), (450, 160, 300, 110, "#fb7185", .5), (820, -10, 240, 130, "#22d3ee", .5)],
+         text="Usage numbers of your open source projects, from Cloudflare to GitHub, in Grafana and live images.",
+         icon=birdcount,
          css=""),
 ]
 
